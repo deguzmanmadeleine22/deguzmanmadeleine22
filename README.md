@@ -1,16 +1,13 @@
-## Hi there 👋
+![Madeleine De Guzman – Data Analytics](banner.png)
 
-<!--
-**deguzmanmadeleine22/deguzmanmadeleine22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Mads 👋
 
-Here are some ideas to get you started:
+A data analytics student and career shifter from e-commerce, focused on turning messy data into clear stories.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Skills:** SQL · Python · Power BI
+
+**Featured projects**
+- [Adobo Bank: Customer Spending Analysis](https://github.com/deguzmanmadeleine22/Adobo-Bank-Customer-Spending-Analysis)
+- [Adobo Bank: Streamlit Dashboard](https://github.com/deguzmanmadeleine22/Adobo-Bank-Streamlit-Dashboard)
+
+📫 Open to remote internships
