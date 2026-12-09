@@ -1,4 +1,4 @@
-![Madeleine De Guzman – Data Analytics](github banner.png)
+![Madeleine De Guzman – Data Analytics](banner.png)
 
 Hi, I'm Mads 👋
 
